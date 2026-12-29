@@ -1,0 +1,3 @@
+import ResultDialog from './ResultDialog'
+import DailyCountdown from './DailyCountdown'
+export default function PassModal({now,close,history}){return <ResultDialog close={close}><svg className="face" viewBox="0 0 150 104" aria-hidden><circle cx="75" cy="52" r="47" fill="#e3f1ff"/><g stroke="#1246ab" strokeWidth="6" strokeLinecap="round" fill="none"><path d="M60 40v6m30-6v6M56 62q19 22 38 0"/></g></svg><h2 id="result-title">Better luck next time!</h2><p>{history?'PASS · No demo reward on this spin.':'Come back tomorrow and try again.'}</p>{!history&&<DailyCountdown now={now}/>}<p>Reward claims are subject to verification.</p><button className="primary" onClick={close}>Close</button></ResultDialog>}
